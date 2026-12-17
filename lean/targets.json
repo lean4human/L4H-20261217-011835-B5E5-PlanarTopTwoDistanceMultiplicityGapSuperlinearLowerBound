@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011835-B5E5-PlanarTopTwoDistanceMultiplicityGapSuperlinearLowerBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "d83795641946d3c3ec56407d0b6d52588ecc79d6bbb7ce942fc2dec23af883c4",
+      "source": {
+        "revision": "ee92a5224b1904487b49255c1d79b7fd3cf6603c",
+        "path": "README.md",
+        "sha256": "d48e609888578330884b7353adfecc3a96d84bab62ee49dcae98cb05520b9c6d",
+        "authors": [
+          "Felix Christian Clemen",
+          "Adrian Dumitrescu",
+          "Dingyuan Liu"
+        ],
+        "locator": "On Multiplicities of Interpoint Distances, arXiv:2505.04283v5, p. 3, §1.3, Problem 1.11",
+        "prior_credit": "Paul Erdős posed the historical question. Clemen, Dumitrescu, and Liu proved a logarithmic-factor lower bound in Corollary 1.10 and posed the stronger bound in Problem 1.11. Colin Snyder supplied a formal proof for that bound. Theofil Xeff reports a polynomial lower bound in Theorem 1.1."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a finite set $A\\subseteq\\mathbb R^2$, let $D(A)$ be the set of distances between distinct points of $A$. For $d\\in D(A)$, let $f_A(d)$ count the unordered pairs at distance $d$. List the distinct distance values as $d_1,\\ldots,d_k$ in nonincreasing order of $f_A(d_i)$. Two distinct distances may tie in multiplicity and still occupy separate ranks. In particular, a tie for first gives $f_A(d_1)-f_A(d_2)=0$.\n\nLet $M(n)$ be the maximum of $f_A(d_1)-f_A(d_2)$ over the eligible sets of $n$ points. Is there a constant $c>0$ such that for every sufficiently large integer $n$,\n$$M(n)\\ge n^{1+c/\\log\\log n}\\,?$$",
+          "title": "Clemen–Dumitrescu–Liu’s superlinear lower-bound question on the top two planar distance multiplicities",
+          "value": "A positive resolution establishes a superlinear separation between the two highest distance multiplicities for some planar set of each sufficiently large size."
+        },
+        "zh": {
+          "statement": "设 $A\\subseteq\\mathbb R^2$ 为有限点集，$D(A)$ 为 $A$ 中不同点之间的距离值组成的集合。对 $d\\in D(A)$，用 $f_A(d)$ 表示距离为 $d$ 的无序点对数。将不同的距离值记作 $d_1,\\ldots,d_k$，按 $f_A(d_i)$ 从大到小排列。两个不同距离的重数可以相同，它们仍各占一个名次。因此，若第一名并列，则 $f_A(d_1)-f_A(d_2)=0$。\n\n以 $M(n)$ 表示符合条件的所有 $n$ 点集上 $f_A(d_1)-f_A(d_2)$ 的最大值。是否存在常数 $c>0$，使对所有充分大的整数 $n$ 都有\n$$M(n)\\ge n^{1+c/\\log\\log n}\\,?$$",
+          "title": "克莱门、杜米特雷斯库和刘关于平面点集前两名距离重数之差的超线性下界问题",
+          "value": "肯定解说明，对每个充分大的点数，都存在一个平面点集，使前两名距离的重数之差至少达到题设的超线性下界。"
+        }
+      }
+    }
+  }
 }
